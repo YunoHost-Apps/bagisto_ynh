@@ -7,7 +7,7 @@ name = "Bagisto"
 description.en = "eCommerce platform"
 description.fr = "Plateforme de eCommerce"
 
-version = "2.5.2~ynh1"
+version = "2.5.3~ynh1"
 
 maintainers = ["eric_G"]
 
@@ -51,8 +51,8 @@ ram.runtime = "50M"
     [resources.sources]
 
     [resources.sources.main]
-    url = "https://github.com/bagisto/bagisto/archive/refs/tags/v2.5.2.tar.gz"
-    sha256 = "3f98402ad1d2659fc78039e6aca0fb419680024f8ff9f10aa925d144837afdd7"
+    url = "https://github.com/bagisto/bagisto/archive/refs/tags/v2.5.3.tar.gz"
+    sha256 = "785f6bac8846a6ae9389f6ba3e7c253d21dc55c4135cbb19ced98ff3de41358b"
 
     autoupdate.strategy = "latest_github_tag"
 
